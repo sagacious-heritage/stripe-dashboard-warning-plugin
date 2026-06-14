@@ -45,3 +45,7 @@ single-page-app navigation, where the page never fully reloads.
 Trade-off: the content script now runs on every dashboard page rather than only settings
 URLs. That is required to detect in-app navigation into Settings. The script does nothing
 on non-settings pages beyond the lightweight URL check.
+
+## License
+
+MIT — see [LICENSE](LICENSE).
