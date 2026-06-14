@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Stripe API Reminder",
+  "version": "1.1",
+  "description": "Reminds you to configure Stripe via the API when you open the dashboard settings (the web UI is a no-op).",
+  "content_scripts": [
+    {
+      "matches": ["*://dashboard.stripe.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_start"
+    }
+  ]
+}
